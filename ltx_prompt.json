@@ -15,7 +15,7 @@
   "6": {
     "class_type": "CLIPTextEncode",
     "inputs": {
-      "text": "Cinematic shot: a young man in a dark hoodie sits at a desk in a dim room lit only by the glow of a computer monitor, lines of code on the screen, he slowly looks up from the keyboard toward the camera, moody teal and amber lighting, shallow depth of field, photorealistic, detailed, high quality",
+      "text": "REI, a young anime sysadmin, short black hair with a teal streak, dark techwear jacket with circuit trim, small transparent visor, calm confident smirk; neon server room, teal and magenta glow, clean 2D cel-shaded anime style, crisp linework. Medium shot: REI faces the camera in the neon server room, talking with subtle head motion, blinking server LEDs behind, detailed, high quality",
       "clip": [
         "4",
         0
@@ -51,7 +51,7 @@
     "inputs": {
       "width": 512,
       "height": 768,
-      "length": 49,
+      "length": 73,
       "batch_size": 1
     }
   },

@@ -15,7 +15,7 @@
   "6": {
     "class_type": "CLIPTextEncode",
     "inputs": {
-      "text": "Extreme close-up of a smartphone held in an anime character hand with a dark techwear sleeve with circuit trim; the phone screen is minimal and clean, showing only one large rounded toggle switch sliding on, no text, no letters, no numbers, no writing anywhere; neon teal and magenta reflections on the glass, server room bokeh, clean 2D cel-shaded anime style, crisp linework, detailed, high quality",
+      "text": "REI, a young anime sysadmin, short black hair with a teal streak, dark techwear jacket with circuit trim, small transparent visor, calm confident smirk; neon server room, teal and magenta glow, clean 2D cel-shaded anime style, crisp linework. Medium shot: REI faces the camera in the neon server room, talking with a slight head shake, serious expression, blinking server LEDs behind, detailed, high quality",
       "clip": [
         "4",
         0

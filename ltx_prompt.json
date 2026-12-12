@@ -15,7 +15,7 @@
   "6": {
     "class_type": "CLIPTextEncode",
     "inputs": {
-      "text": "A laptop, a smartphone and a desktop monitor on a desk light up one by one, screens flickering on in sequence, beside REI, a young anime sysadmin with short black hair with a teal streak and a dark techwear jacket with circuit trim, watching with a calm confident smirk; neon server room, teal and magenta glow, clean 2D cel-shaded anime style, crisp linework, no readable text on screens, detailed, high quality",
+      "text": "REI, a young anime sysadmin, short black hair with a teal streak, dark techwear jacket with circuit trim, small transparent visor, calm confident smirk; neon server room, teal and magenta glow, clean 2D cel-shaded anime style, crisp linework. REI taps a glowing shield-shaped badge floating in the air and nods confidently, no text or letters anywhere, detailed, high quality",
       "clip": [
         "4",
         0
